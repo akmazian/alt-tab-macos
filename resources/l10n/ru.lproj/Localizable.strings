@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "Отмена";
 "Capture windows in the background" = "Захватывать окна в фоновом режиме";
-"Check for updates now…" = "Проверить обновления сейчас…";
 "Check for updates periodically" = "Периодически проверять обновления";
 "Check for updates…" = "Проверить обновления…";
 "Check permissions…" = "Проверить разрешения…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Не удалось деактивировать этот компьютер";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Не удалось сохранить лицензию в Связке ключей macOS. Передайте указанные ниже сведения разработчику.";
 "Couldn't submit feedback" = "Не удалось отправить отзыв";
-"Crash reports policy" = "Политика отчётов о сбоях";
 "Create GitHub issue" = "Создать issue на GitHub";
 "Cursor follows focus" = "Курсор следует за фокусом";
 "Customize more…" = "Дополнительная настройка…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Откройте стиль «Заголовки» с Pro";
 "Up to 9 shortcuts" = "До 9 сочетаний клавиш";
 "Update now" = "Обновить сейчас";
-"Updates policy" = "Политика обновлений";
 "Usage" = "Использование";
 "Use App Icons" = "Использовать значки";
 "Use Titles" = "Использовать заголовки";

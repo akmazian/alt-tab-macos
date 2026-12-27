@@ -227,12 +227,9 @@
 "Capture windows in the background" = "Capture windows in the background";
 
 /* No comment provided by engineer. */
-"Check for updates now…" = "Check for updates now…";
-
-/* No comment provided by engineer. */
 "Check for updates periodically" = "Check for updates periodically";
 
-/* Menubar option */
+/* No comment provided by engineer. */
 "Check for updates…" = "Check for updates…";
 
 /* Menubar option */
@@ -282,9 +279,6 @@
 
 /* No comment provided by engineer. */
 "Couldn't submit feedback" = "Couldn't submit feedback";
-
-/* No comment provided by engineer. */
-"Crash reports policy" = "Crash reports policy";
 
 /* No comment provided by engineer. */
 "Create GitHub issue" = "Create GitHub issue";
@@ -1012,9 +1006,6 @@
 
 /* No comment provided by engineer. */
 "Update now" = "Update now";
-
-/* No comment provided by engineer. */
-"Updates policy" = "Updates policy";
 
 /* No comment provided by engineer. */
 "Usage" = "Usage";

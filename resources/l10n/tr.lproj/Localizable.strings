@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "İptal";
 "Capture windows in the background" = "Pencereleri arka planda yakala";
-"Check for updates now…" = "Şimdi güncellemeleri denetle…";
 "Check for updates periodically" = "Güncellemeleri düzenli olarak denetle";
 "Check for updates…" = "Güncellemeleri denetle…";
 "Check permissions…" = "İzinleri denetle…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Bu makine devre dışı bırakılamadı";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Lisansınız macOS Anahtar Zinciri’ne kaydedilemedi. Aşağıdaki ayrıntıları geliştiriciyle paylaşın.";
 "Couldn't submit feedback" = "Geri bildirim gönderilemedi";
-"Crash reports policy" = "Çökme raporları ilkesi";
 "Create GitHub issue" = "GitHub konusu oluştur";
 "Cursor follows focus" = "İmleç odağı izler";
 "Customize more…" = "Daha fazla özelleştir…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Pro ile Başlıklar stilinin kilidini açın";
 "Up to 9 shortcuts" = "En fazla 9 kısayol";
 "Update now" = "Şimdi güncelle";
-"Updates policy" = "Güncelleme ilkesi";
 "Usage" = "Kullanım";
 "Use App Icons" = "Uygulama simgelerini kullan";
 "Use Titles" = "Başlıkları kullan";

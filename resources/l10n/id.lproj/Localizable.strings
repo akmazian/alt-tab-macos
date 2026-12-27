@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "Batal";
 "Capture windows in the background" = "Tangkap jendela di latar belakang";
-"Check for updates now…" = "Periksa pembaruan sekarang…";
 "Check for updates periodically" = "Periksa pembaruan secara berkala";
 "Check for updates…" = "Periksa pembaruan…";
 "Check permissions…" = "Periksa izin…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Tidak dapat menonaktifkan mesin tersebut";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Tidak dapat menyimpan lisensi Anda ke Rantai Kunci macOS. Bagikan detail di bawah ini kepada pengembang.";
 "Couldn't submit feedback" = "Tidak dapat mengirim masukan";
-"Crash reports policy" = "Kebijakan laporan kerusakan";
 "Create GitHub issue" = "Buat isu GitHub";
 "Cursor follows focus" = "Kursor mengikuti fokus";
 "Customize more…" = "Sesuaikan lebih lanjut…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Buka gaya Judul dengan Pro";
 "Up to 9 shortcuts" = "Hingga 9 pintasan";
 "Update now" = "Perbarui sekarang";
-"Updates policy" = "Kebijakan pembaruan";
 "Usage" = "Penggunaan";
 "Use App Icons" = "Gunakan ikon aplikasi";
 "Use Titles" = "Gunakan judul";

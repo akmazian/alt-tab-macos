@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "Annulla";
 "Capture windows in the background" = "Cattura finestre in background";
-"Check for updates now…" = "Cerca aggiornamenti ora…";
 "Check for updates periodically" = "Cerca aggiornamenti periodicamente";
 "Check for updates…" = "Cerca aggiornamenti…";
 "Check permissions…" = "Controlla i permessi…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Impossibile disattivare quel dispositivo";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Impossibile salvare la tua licenza nel Portachiavi di macOS. Condividi i dettagli qui sotto con lo sviluppatore.";
 "Couldn't submit feedback" = "Impossibile inviare il feedback";
-"Crash reports policy" = "Politica dei resoconti di arresti anomali";
 "Create GitHub issue" = "Crea ticket GitHub";
 "Cursor follows focus" = "Il cursore segue il focus";
 "Customize more…" = "Personalizza di più…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Sblocca lo stile Titoli con Pro";
 "Up to 9 shortcuts" = "Fino a 9 scorciatoie";
 "Update now" = "Aggiorna ora";
-"Updates policy" = "Politica degli aggiornamenti";
 "Usage" = "Utilizzo";
 "Use App Icons" = "Usa le icone delle app";
 "Use Titles" = "Usa i titoli";

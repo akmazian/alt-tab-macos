@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "Avbryt";
 "Capture windows in the background" = "Fånga fönster i bakgrunden";
-"Check for updates now…" = "Sök efter uppdateringar nu…";
 "Check for updates periodically" = "Sök efter uppdateringar regelbundet";
 "Check for updates…" = "Sök efter uppdateringar…";
 "Check permissions…" = "Kontrollera behörigheter…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Kunde inte inaktivera den datorn";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Kunde inte spara din licens i macOS Nyckelring. Dela uppgifterna nedan med utvecklaren.";
 "Couldn't submit feedback" = "Kunde inte skicka feedback";
-"Crash reports policy" = "Policy för kraschrapporter";
 "Create GitHub issue" = "Skapa GitHub-ärende";
 "Cursor follows focus" = "Markören följer fokus";
 "Customize more…" = "Anpassa mer…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Lås upp stilen Titlar med Pro";
 "Up to 9 shortcuts" = "Upp till 9 kortkommandon";
 "Update now" = "Uppdatera nu";
-"Updates policy" = "Policy för uppdateringar";
 "Usage" = "Användning";
 "Use App Icons" = "Använd appikoner";
 "Use Titles" = "Använd titlar";

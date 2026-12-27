@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "Annuleer";
 "Capture windows in the background" = "Vensters op de achtergrond vastleggen";
-"Check for updates now…" = "Nu op updates controleren…";
 "Check for updates periodically" = "Regelmatig op updates controleren";
 "Check for updates…" = "Op updates controleren…";
 "Check permissions…" = "Rechten controleren…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "Kon dat apparaat niet deactiveren";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "Kon je licentie niet opslaan in de macOS Sleutelhanger. Deel de gegevens hieronder met de ontwikkelaar.";
 "Couldn't submit feedback" = "Kon feedback niet versturen";
-"Crash reports policy" = "Beleid voor crashrapporten";
 "Create GitHub issue" = "GitHub-issue aanmaken";
 "Cursor follows focus" = "Cursor volgt focus";
 "Customize more…" = "Meer aanpassen…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Ontgrendel de stijl Titels met Pro";
 "Up to 9 shortcuts" = "Tot 9 sneltoetsen";
 "Update now" = "Nu bijwerken";
-"Updates policy" = "Updatebeleid";
 "Usage" = "Gebruik";
 "Use App Icons" = "App-symbolen gebruiken";
 "Use Titles" = "Titels gebruiken";

@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "ยกเลิก";
 "Capture windows in the background" = "จับภาพหน้าต่างในเบื้องหลัง";
-"Check for updates now…" = "ตรวจหาอัปเดตทันที…";
 "Check for updates periodically" = "ตรวจหาอัปเดตเป็นระยะ";
 "Check for updates…" = "ตรวจหาอัปเดต…";
 "Check permissions…" = "ตรวจสอบสิทธิ์…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "ไม่สามารถปิดใช้งานเครื่องนั้น";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "ไม่สามารถบันทึกสิทธิ์ใช้งานของคุณไปยังพวงกุญแจของ macOS โปรดแบ่งปันรายละเอียดด้านล่างกับนักพัฒนา";
 "Couldn't submit feedback" = "ไม่สามารถส่งคำติชม";
-"Crash reports policy" = "นโยบายรายงานการขัดข้อง";
 "Create GitHub issue" = "สร้างปัญหาบน GitHub";
 "Cursor follows focus" = "เคอร์เซอร์ตามโฟกัส";
 "Customize more…" = "ปรับแต่งเพิ่มเติม…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "ปลดล็อกสไตล์ชื่อด้วย Pro";
 "Up to 9 shortcuts" = "ทางลัดสูงสุด 9 ชุด";
 "Update now" = "อัปเดตทันที";
-"Updates policy" = "นโยบายการอัปเดต";
 "Usage" = "การใช้งาน";
 "Use App Icons" = "ใช้ไอคอนแอป";
 "Use Titles" = "ใช้ชื่อหน้าต่าง";

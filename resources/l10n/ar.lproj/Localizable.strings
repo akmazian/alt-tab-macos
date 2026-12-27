@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "إلغاء";
 "Capture windows in the background" = "التقاط النوافذ في الخلفية";
-"Check for updates now…" = "البحث عن التحديثات الآن…";
 "Check for updates periodically" = "البحث عن التحديثات بشكل دوري";
 "Check for updates…" = "البحث عن التحديثات…";
 "Check permissions…" = "التحقق من الأذونات…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "تعذّر إلغاء تفعيل ذلك الجهاز";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "تعذّر حفظ ترخيصك في سلسلة مفاتيح macOS. يُرجى مشاركة التفاصيل أدناه مع المطوّر.";
 "Couldn't submit feedback" = "تعذّر إرسال الملاحظات";
-"Crash reports policy" = "سياسة تقارير الأعطال";
 "Create GitHub issue" = "إنشاء مشكلة على GitHub";
 "Cursor follows focus" = "المؤشر يتبع التركيز";
 "Customize more…" = "تخصيص المزيد…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "افتح نمط العناوين مع Pro";
 "Up to 9 shortcuts" = "حتى 9 اختصارات";
 "Update now" = "التحديث الآن";
-"Updates policy" = "سياسة التحديثات";
 "Usage" = "الاستخدام";
 "Use App Icons" = "استخدام أيقونات التطبيقات";
 "Use Titles" = "استخدام العناوين";

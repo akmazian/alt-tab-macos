@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "キャンセル";
 "Capture windows in the background" = "バックグラウンドでウインドウをキャプチャ";
-"Check for updates now…" = "今すぐアップデートを確認…";
 "Check for updates periodically" = "アップデートを定期的に確認";
 "Check for updates…" = "アップデートを確認…";
 "Check permissions…" = "権限を確認…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "そのマシンを非アクティブ化できませんでした";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "ライセンスを macOS キーチェーンに保存できませんでした。以下の詳細を開発者に共有してください。";
 "Couldn't submit feedback" = "フィードバックを送信できませんでした";
-"Crash reports policy" = "クラッシュレポートのポリシー";
 "Create GitHub issue" = "GitHub Issue を作成";
 "Cursor follows focus" = "カーソルがフォーカスに従う";
 "Customize more…" = "さらにカスタマイズ…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Pro でタイトルのスタイルを解除";
 "Up to 9 shortcuts" = "最大9個のショートカット";
 "Update now" = "今すぐアップデート";
-"Updates policy" = "アップデートのポリシー";
 "Usage" = "使用状況";
 "Use App Icons" = "App アイコンを使用";
 "Use Titles" = "タイトルを使用";

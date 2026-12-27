@@ -71,7 +71,6 @@
 "Bundle ID" = "Bundle ID";
 "Cancel" = "취소";
 "Capture windows in the background" = "백그라운드에서 윈도우 캡처";
-"Check for updates now…" = "지금 업데이트 확인…";
 "Check for updates periodically" = "주기적으로 업데이트 확인";
 "Check for updates…" = "업데이트 확인…";
 "Check permissions…" = "권한 확인…";
@@ -90,7 +89,6 @@
 "Couldn't deactivate that machine" = "해당 기기를 비활성화할 수 없습니다";
 "Couldn't save your license to the macOS Keychain. Please share the details below with the developer." = "라이선스를 macOS 키체인에 저장할 수 없습니다. 아래 세부 정보를 개발자와 공유해 주세요.";
 "Couldn't submit feedback" = "피드백을 제출할 수 없습니다";
-"Crash reports policy" = "충돌 보고서 정책";
 "Create GitHub issue" = "GitHub 이슈 생성";
 "Cursor follows focus" = "커서가 포커스를 따라감";
 "Customize more…" = "더 사용자화…";
@@ -330,7 +328,6 @@
 "Unlock the Titles style with Pro" = "Pro로 제목 스타일 잠금 해제";
 "Up to 9 shortcuts" = "최대 9개 단축키";
 "Update now" = "지금 업데이트";
-"Updates policy" = "업데이트 정책";
 "Usage" = "사용량";
 "Use App Icons" = "앱 아이콘 사용";
 "Use Titles" = "제목 사용";
