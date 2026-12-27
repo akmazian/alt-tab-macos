@@ -23,7 +23,10 @@ if let command = CliClient.detectCommand() {
 // turn. The process is going down either way there, so the stack dump is worth the risk of running the
 // handler.
 signal(SIGTRAP) { s in
-    emergencyExit("Exiting after receiving signal", s)
+    emergencyCleanup("Crashing after receiving signal", s)
+    // then crash after all, so that macOS writes a crash report
+    signal(s, SIG_DFL)
+    raise(s)
 }
 // - SIGTERM: if the app is quit/force-quit from Activity Monitor, it will receive SIGTERM and applicationWillTerminate won't be called
 // - SIGINT/SIGHUP: if the app was launched from a terminal, ctrl-C reaches its whole process group and
@@ -60,9 +63,9 @@ sigemptyset(&handledMask)
 pthread_sigmask(SIG_UNBLOCK, &handledMask, nil)
 
 // - if the app crashes in objective-c code, an NSException may be sent
-// we intercept the exception, and do an emergency exit
+// we intercept the exception, and clean up. The runtime aborts once this returns, and macOS writes a crash report
 NSSetUncaughtExceptionHandler { (exception) in
-    emergencyExit("Exiting after receiving uncaught NSException", exception)
+    emergencyCleanup("Crashing after receiving uncaught NSException", exception)
 }
 
 App.shared.run()
@@ -74,11 +77,8 @@ func printStackTrace() {
     }
 }
 
-// during an emergency exit, we re-enable the native command+tab, and log
-// note: _exit, not exit. exit runs atexit handlers and static destructors, which tear down
-// framework state (e.g. mutexes) while other threads are still running. AppKit's event thread
-// then crashes with 'mutex lock failed: Invalid argument'
-fileprivate func emergencyExit(_ logs: Any?...) {
+// during an emergency exit or a crash, we re-enable the native command+tab, and log
+fileprivate func emergencyCleanup(_ logs: Any?...) {
     setNativeCommandTabEnabled(true)
     print(logs)
     printStackTrace()
@@ -86,6 +86,13 @@ fileprivate func emergencyExit(_ logs: Any?...) {
     StapledTicket.restoreBeforeExit()
     fflush(stdout)
     fflush(stderr)
+}
+
+// note: _exit, not exit. exit runs atexit handlers and static destructors, which tear down
+// framework state (e.g. mutexes) while other threads are still running. AppKit's event thread
+// then crashes with 'mutex lock failed: Invalid argument'
+fileprivate func emergencyExit(_ logs: Any?...) {
+    emergencyCleanup(logs)
     _exit(0)
 }
 
