@@ -748,7 +748,8 @@ extension App: NSApplicationDelegate {
         LicenseManager.shared.onStateChanged = { state in
             Menubar.refreshLicenseMenuItems()
             if !LicenseManager.shared.isMocked {
-                syncLicenseCookie(state: state)
+                // unlocked isn't paid for, so the website isn't told it is
+                if !LicenseManager.shared.unlocked { syncLicenseCookie(state: state) }
                 ProTransitionManager.shared.onLicenseStateChanged()
             }
             UpgradeTab.refreshStatus()

@@ -55,6 +55,22 @@ final class LicenseManagerTests: XCTestCase {
         XCTAssertEqual(celebrations, 0)
     }
 
+    // MARK: - Unlocked (this fork)
+
+    func testUnlockedCopyIsProWithoutALicenseAndRestoresSelectionsOnce() {
+        defaults.set(clock.now.timeIntervalSince1970, forKey: "trialStartDate")
+        clock.advance(days: 100)
+        XCTAssertEqual(manager.computeState(), .trialExpired)
+        let unlocked = LicenseManager(clock: clock, keychain: keychain, api: api, defaults: defaults, unlocked: true)
+        var restores = 0
+        unlocked.onBeforeProUnlock = { restores += 1 }
+        unlocked.initialize()
+        unlocked.refreshState()
+        XCTAssertEqual(unlocked.state, .pro)
+        XCTAssertFalse(unlocked.isProLocked)
+        XCTAssertEqual(restores, 1)
+    }
+
     // MARK: - Launch / initialize
 
     private func becomeUsable() {
