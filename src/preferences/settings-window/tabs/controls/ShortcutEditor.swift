@@ -401,7 +401,6 @@ final class AppearancePane {
         AppearanceTab.labelTheme,
         AppearanceTab.labelShortcutStyle,
         AppearanceTab.labelPreviewSelectedWindow,
-        ProBadgeView.proLabel,
     ] + AppearanceStylePreference.allCases.map { $0.localizedString }
       + AppearanceSizePreference.allCases.map { $0.localizedString }
       + AppearanceThemePreference.allCases.map { $0.localizedString }
@@ -425,7 +424,6 @@ final class AppearancePane {
             globalIndex: { Preferences.appearanceStyle.index },
             proGatedIndices: AppearanceTab.proGatedAppearanceStyleIndices(),
             onChange: onChange)
-        AppearanceTab.addProBadgesToStyleButtons(style.stack)
 
         size = ShortcutOverrideSegmented(
             baseName: "appearanceSizeOverride",
@@ -433,10 +431,6 @@ final class AppearancePane {
             globalIndex: { Preferences.appearanceSize.index },
             proGatedIndices: [AppearanceSizePreference.allCases.firstIndex(of: .auto)!],
             segmentWidth: 100,
-            attachBadge: { c in AppearanceTab.addProBadgeToAutoSegment(c) },
-            refreshBadge: { c, overlay in
-                AppearanceTab.refreshTrailingSegmentBadge(c, proIndex: AppearanceSizePreference.allCases.firstIndex(of: .auto)!, overlay: overlay)
-            },
             onChange: onChange)
 
         theme = ShortcutOverrideSegmented(
@@ -445,8 +439,6 @@ final class AppearancePane {
             globalIndex: { Preferences.appearanceTheme.index },
             proGatedIndices: [],
             segmentWidth: 100,
-            attachBadge: nil,
-            refreshBadge: nil,
             onChange: onChange)
 
         shortcutStyle = ShortcutOverrideSegmented(
@@ -455,10 +447,6 @@ final class AppearancePane {
             globalIndex: { Preferences.shortcutStyle.index },
             proGatedIndices: [ShortcutStylePreference.allCases.firstIndex(of: .searchOnRelease)!],
             segmentWidth: 100,
-            attachBadge: { c in AppearanceTab.addProBadgeToShortcutStyleSegment(c, proIndex: ShortcutStylePreference.allCases.firstIndex(of: .searchOnRelease)!) },
-            refreshBadge: { c, overlay in
-                AppearanceTab.refreshTrailingSegmentBadge(c, proIndex: ShortcutStylePreference.allCases.firstIndex(of: .searchOnRelease)!, overlay: overlay)
-            },
             onChange: onChange)
 
         preview = ShortcutOverrideSwitch(
@@ -575,38 +563,25 @@ class ShortcutOverrideBinding {
 }
 
 /// A segmented control wired to a per-shortcut "override" preference (e.g. `appearanceSizeOverride2`).
-/// Displays the override value when one is set, otherwise the global. Owns its own unlink button
-/// and an optional pro-badge overlay on a Pro-gated segment.
+/// Displays the override value when one is set, otherwise the global. Owns its own unlink button.
 final class ShortcutOverrideSegmented: ShortcutOverrideBinding {
     let segmented: NSSegmentedControl
-    private let badgeOverlay: ProBadgeView.SegmentOverlay?
 
     private let cases: [MacroPreference]
     private let globalIndex: () -> Int
     private let proGatedIndices: Set<Int>
-    private let refreshBadge: ((NSSegmentedControl, ProBadgeView.SegmentOverlay) -> Void)?
 
     init(baseName: String,
          cases: [MacroPreference],
          globalIndex: @escaping () -> Int,
          proGatedIndices: Set<Int>,
          segmentWidth: CGFloat,
-         attachBadge: ((NSSegmentedControl) -> ProBadgeView.SegmentOverlay)?,
-         refreshBadge: ((NSSegmentedControl, ProBadgeView.SegmentOverlay) -> Void)?,
          onChange: (() -> Void)?) {
         self.cases = cases
         self.globalIndex = globalIndex
         self.proGatedIndices = proGatedIndices
-        self.refreshBadge = refreshBadge
         segmented = LabelAndControl.makeSegmentedControl(
             Preferences.indexToName(baseName, 0), cases, segmentWidth: segmentWidth, extraAction: nil)
-        badgeOverlay = attachBadge?(segmented)
-        if let overlay = badgeOverlay {
-            overlay.badge.onWindowKeyChanged = { [weak segmented] in
-                guard let segmented, let refreshBadge else { return }
-                refreshBadge(segmented, overlay)
-            }
-        }
         super.init(baseName: baseName, onChange: onChange)
         let weakSelf = WeakRef(self)
         segmented.onAction = { control in
@@ -621,12 +596,6 @@ final class ShortcutOverrideSegmented: ShortcutOverrideBinding {
 
     override func renderGlobal() {
         select(globalIndex())
-    }
-
-    override func didRender() {
-        if let overlay = badgeOverlay, let refreshBadge {
-            refreshBadge(segmented, overlay)
-        }
     }
 
     private func select(_ index: Int) {

@@ -105,7 +105,7 @@ class Menubar {
         case .pro:
             toggleUpgradeMenuItem(false)
             supportProjectMenuItem.isHidden = true
-            myAccountMenuItem.isHidden = false
+            myAccountMenuItem.isHidden = LicenseManager.shared.unlocked
         case .proExpired:
             toggleUpgradeMenuItem(true)
             supportProjectMenuItem.isHidden = false
